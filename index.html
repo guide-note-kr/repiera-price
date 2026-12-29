@@ -212,6 +212,16 @@ h2{font-size:clamp(21px,5.2vw,26px);line-height:1.38;letter-spacing:-0.025em;fon
 .card p{margin:10px 0}
 .card h3{font-size:18.5px;color:var(--wine-dark);margin:22px 0 6px;letter-spacing:-0.02em}
 
+/* photo figures */
+.photo{background:#fff;border:1px solid #E7D8DA;border-radius:22px;box-shadow:var(--shadow);padding:12px;margin:16px 0 0}
+.photo img{display:block;width:100%;height:auto;border-radius:14px;background:#F6EFF0}
+.photo.in-card{background:#FBF6F7;border:1px solid var(--line);border-radius:16px;box-shadow:none;padding:10px;margin-top:18px}
+.photo.in-card img{border-radius:10px}
+@media(max-width:480px){
+  .photo{padding:14px}
+  .photo.in-card{padding:12px}
+}
+
 .factor-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
 @media(min-width:620px){.factor-grid{grid-template-columns:1fr 1fr}}
 .factor{border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:16px 16px 14px;background:#FEFBFA}
@@ -418,6 +428,10 @@ details.faq[open]{background:#fff;border-color:#E2C8D0}
     <a href="#consult">상담 신청</a>
   </nav>
 
+  <figure class="photo">
+    <img src="images/repiera-set-full.webp" alt="두드림 리피어라 본품 큰 박스와 작은 박스, 개별 포 2개, 품질보증서를 함께 놓은 전체 구성" width="1200" height="900" loading="eager" fetchpriority="high">
+  </figure>
+
   <!-- 01 -->
   <section class="card" id="price" aria-labelledby="h-price">
     <div class="sec-head">
@@ -534,6 +548,10 @@ details.faq[open]{background:#fff;border-color:#E2C8D0}
     </div>
     <p class="table-note">※ 원료명과 함량은 실제 제품 표시사항을 기준으로 확인해 주세요.</p>
 
+    <figure class="photo in-card">
+      <img src="images/repiera-box-sachets.webp" alt="두드림 리피어라 본품 박스 위에 놓인 개별 포 2개 클로즈업 — 한 포에 1,600 mg(300 mg 2정 + 500 mg 2정)" width="1100" height="825" loading="eager">
+    </figure>
+
     <h3>주요 기능성 원료 3가지와 비타민 D</h3>
     <div class="benefit-grid">
       <div class="benefit">
@@ -608,6 +626,10 @@ details.faq[open]{background:#fff;border-color:#E2C8D0}
       <div class="ing-item">셀렌</div>
     </div>
     <p class="ing-note">※ 주원료 14종 중 본사 안내에 이름이 표시된 원료를 정리했습니다. 전체 원료명과 함량은 제품 표시사항을 확인해 주세요.</p>
+
+    <figure class="photo in-card">
+      <img src="images/repiera-boxes-cert.webp" alt="두드림 리피어라 큰 박스와 작은 박스, 품질보증서를 정면으로 담은 제품 구성" width="1100" height="825" loading="eager">
+    </figure>
   </section>
 
   <!-- 03 -->
@@ -745,6 +767,10 @@ details.faq[open]{background:#fff;border-color:#E2C8D0}
     </ol>
 
     <div class="callout"><b>상담 전에 미리 적어 두면 좋은 것</b><span>연락 가능한 시간대, 나이, 현재 불편한 증상, 함께 섭취 중인 건강기능식품, 궁금한 점을 메모해 두면 상담이 짧고 정확해집니다.</span></div>
+
+    <figure class="photo in-card">
+      <img src="images/repiera-sachets-cert.webp" alt="두드림 리피어라 개별 포 2개와 품질보증서를 나란히 놓은 사진" width="1100" height="825" loading="eager">
+    </figure>
   </section>
 
   <!-- 06 -->
@@ -819,6 +845,10 @@ details.faq[open]{background:#fff;border-color:#E2C8D0}
       </details>
     </div>
   </section>
+
+  <figure class="photo">
+    <img src="images/repiera-cert-box-hand.webp" alt="손에 들고 있는 두드림 리피어라 품질보증서와 본품 박스" width="1100" height="825" loading="eager">
+  </figure>
 
   <!-- CTA -->
   <section class="cta-card" id="consult" aria-labelledby="h-cta">
